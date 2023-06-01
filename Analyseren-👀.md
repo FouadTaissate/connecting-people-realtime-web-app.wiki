@@ -1,5 +1,5 @@
 ## opdracht
-Ontwerp en maak met een team een website voor een opdrachtgever waarbij je verschillende performance technieken toepast.
+De opdracht was om een verassende realtime web applicatie te amken voor onze opdrachtgever
 
 
 ### Projectboard
