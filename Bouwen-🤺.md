@@ -1,1 +1,8 @@
-k
+# Realtime using sockets
+
+
+## tipruimte
+
+## tekenruimte
+
+## viewcounter
