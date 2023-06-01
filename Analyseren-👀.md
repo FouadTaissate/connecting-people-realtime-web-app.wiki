@@ -12,10 +12,15 @@ De opdracht was om een verassende realtime web applicatie te amken voor onze opd
 * project samen brengen
 
 > Trisjan 
+
 > Marco 
+
 > Ivar
+
 > Tobias
+
 > Robin
+
 > Youssra
 
 
@@ -23,8 +28,11 @@ De opdracht was om een verassende realtime web applicatie te amken voor onze opd
 * tipruimte
 
 > Fouad
-> Trisjan 
-> Marco 
+
+> Trisjan
+ 
+> Marco
+ 
 > Ivar
 
 
