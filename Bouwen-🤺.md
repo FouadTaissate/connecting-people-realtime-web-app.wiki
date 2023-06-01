@@ -5,6 +5,11 @@
 
 ## tekenruimte
 
+Voor de tekenruimte heb ik sockets gebruikt zodat meerdere mensen samen op één canvas kunnen tekenen.
+
+Ik heb een canvas gemaakt met p5.js, zodat je erop kunt tekenen. Door de p5.js-bibliotheek als een script-tag in mijn head te linken, kon ik p5 gebruiken in mijn JavaScript-bestand.
+p5 is een JavaScript bibiliotheek waarmee je interactieve grafische toepassingen kan maken.
+
 ````
 let ioServer = io();
 
