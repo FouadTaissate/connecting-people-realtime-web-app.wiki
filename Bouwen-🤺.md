@@ -6,7 +6,7 @@
 # Realtime using sockets
 ## Tipruimte
 
-## tekenruimte
+## Tekenruimte
 
 Voor de tekenruimte heb ik sockets gebruikt zodat meerdere mensen samen op één canvas kunnen tekenen.
 
@@ -68,4 +68,4 @@ function draw() {}
 
 ````
 
-## viewcounter
+## Viewcounter
