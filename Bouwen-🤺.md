@@ -3,6 +3,8 @@
 
 ## Grids
 
+### Waarom Grids
+
 # Realtime using sockets
 ## Tipruimte
 
