@@ -1,6 +1,8 @@
 # Home page
 ## Ontwerp opdrachtgever
 
+### Moeilijkheden
+
 ## Grids
 
 ### Waarom Grids
