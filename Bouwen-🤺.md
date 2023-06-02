@@ -4,9 +4,7 @@
 ## Grids
 
 # Realtime using sockets
-
-
-## tipruimte
+## Tipruimte
 
 ## tekenruimte
 
