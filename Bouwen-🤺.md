@@ -1,5 +1,10 @@
 # Home page
+
+## Huidig design
+
 ## Ontwerp opdrachtgever
+
+## Wat moet er veranderen
 
 ### Moeilijkheden
 
