@@ -1,16 +1,88 @@
 # Home page
+Op 11 Mei tijdens de vorige sprint hadden we een sprint review met de opdrachtgever. In deze sprint review heb ik mijn home page laten zien aan de opdrachtgever. Ze gaf me toen wat feedback daarop.
+
+<img src= "https://github.com/Trisjan/performance-matters-optimized-website/assets/61830362/29f714bc-6018-4910-8fb5-c5b24da9b5b6" width= 400px>
+
+In deze feedback gaf ze aan dat er een nieuw design is voor de home page en ze vroeg me of ik dit ontwerp toe kon passen.
 
 ## Huidig design
+Dit is het huidige design van de home page. Ik heb dit gemaakt met het [Figma prototype](https://www.figma.com/proto/BcmZb4clafkTX1UM1GN3F2/Prototype-v3-Visual-Thinking-in-het-HBO?node-id=21-995&starting-point-node-id=21%3A995&scaling=scale-down) van de opdrachtgever als voorbeeld.
+
+<img src= "https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/61830362/59d59f08-bf87-4624-9aa1-2a71ff0f786c" width= 500px>
 
 ## Ontwerp opdrachtgever
+Hieronder is het nieuwe ontwerp van de opdrachtgever te zien.
+
+https://xd.adobe.com/view/a241fc42-e501-4a37-b561-4a42e80040aa-f712/
+
+<img src= "https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/61830362/4f834ef3-e5ca-4e9c-b2d5-9fb1f22c8196" width= 500px> <br>
+<img src= "https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/61830362/1df90a6c-e753-4e6b-bd52-3042d572c470" width= 500px> <br>
+<img src= "https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/61830362/f2c41d14-d3ee-42e1-accf-d5031a79af12" width= 500px> <br>
+<img src= "https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/61830362/30a09115-c70d-4866-86e2-a261162a9351" width= 500px>
 
 ## Wat moet er veranderen
+Zoals je kunt zien is het nieuwe ontwerp veel uitgebreider. Er zijn veel meer hexagons die allemaal op verschillende posities op de pagina te zien zijn. Ook hebben ze andere kleuren en andere formaties. Ik ga dit doen door 4 verschillende grids te maken. 1 voor elke sectie van de home page.
 
 ### Moeilijkheden
+* Het positioneren van de hexagons zou moeilijk kunnen zijn aangezien ze allemaal anders zijn.
+* Ook het combineren van kleuren in de hexagons kan voor problemen zorgen. In de huidige versie van de home page geef ik de hexagons kleur door een `background-color` op de span van de hexagon te zetten. Ik ga ervoor moeten zorgen dat ik meerdere kleuren mee kan geven.
 
 ## Grids
+Ik heb 4 verschillende grid-containers gemaakt. 1 voor elke sectie van de pagina. In deze grid-containers geef ik elke hexagon een aparte `grid-column-start`, `grid-column-end` en `grid-row-start`. Hiermee kan ik de positities van de hexagons binnen de container manipuleren.
+  
+```
+.grid-container {
+  display: grid;
+  grid-template-columns: auto;
+  margin-top: 1%;
+  justify-content: center;
+}
+
+.blue,
+.h3-blue {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+}
+
+.yellow,
+.h3-yellow {
+  grid-column-start: 6;
+  grid-column-end: 8;
+  grid-row-start: 3;
+}
+
+.light-blue,
+.h3-light-blue {
+  grid-column-start: 3;
+  grid-column-end: 5;
+  grid-row-start: 4;
+}
+
+.red,
+.h3-red {
+  grid-column-start: 5;
+  grid-column-end: 7;
+  grid-row-start: 4;
+}
+
+.gray1,
+.h3-gray1 {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-row-start: 4;
+}
+
+.gray2,
+.h3-gray2 {
+  grid-column-start: 7;
+  grid-column-end: 9;
+  grid-row-start: 4;
+}
+```
 
 ### Waarom Grids
+Ik heb gebruik gemaakt van grids omdat je met behulp van grids controle hebt over de positioneren van elementen, zonder dat je het `position` attribuut aan hoeft te passen (je hoeft geen `position: absolute` te gebuiken of iets dergelijks). Hierdoor ziet de pagina er hetzelfde uit op schermen van verschillende formaten.
 
 # Realtime using sockets
 ## Tipruimte
