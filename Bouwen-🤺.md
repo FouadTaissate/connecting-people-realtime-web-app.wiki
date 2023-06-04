@@ -88,6 +88,25 @@ Ik heb gebruik gemaakt van grids omdat je met behulp van grids controle hebt ove
 # Realtime using sockets
 ## Tipruimte
 
+Onze tipruimte is een realtime chatroom gebaseerd op de 'my first chatroom' deeltaak. We hebben de sockets op dezelfde manier gebruikt als we allemaal in onze chatroom ook hadden gedaan. 
+
+Met deze code zorgden we ervoor dat er een dubbele punt achter de auteur werd geplaatst en dat beide input-velden na het sturen van een tip geleegd worden. 
+
+``` js
+document.querySelector("form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (inputName.value && inputTip.value) {
+    socket.emit("message", inputName.value + ": " + inputTip.value);
+    inputName.value = "";
+    inputTip.value = "";
+  }
+});
+
+```
+
+
+
+
 ## Tekenruimte
 
 Voor de tekenruimte heb ik sockets gebruikt zodat meerdere mensen samen op één canvas kunnen tekenen.
