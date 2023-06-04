@@ -1,4 +1,5 @@
 # Home page
+## Wensen opdrachtgever
 Op 11 Mei tijdens de vorige sprint hadden we een sprint review met de opdrachtgever. In deze sprint review heb ik mijn home page laten zien aan de opdrachtgever. Ze gaf me toen wat feedback daarop.
 
 <img src= "https://github.com/Trisjan/performance-matters-optimized-website/assets/61830362/29f714bc-6018-4910-8fb5-c5b24da9b5b6" width= 400px>
