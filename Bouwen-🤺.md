@@ -103,6 +103,21 @@ document.querySelector("form").addEventListener("submit", (event) => {
 });
 
 ```
+De tipruimte zelf bestaat uit een ul en een form. In de ul worden alle ingezonden tips afgebeeld. De form wordt gebruikt om een tip in te vullen en te verzenden.
+
+De ingezonden tips worden als een grid ingeladen:
+
+``` css
+.tiproom section {
+  background-color: var(--vtSec-DarkBlue);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 0px;
+  grid-row-gap: 2rem;
+  padding-left: 1rem;
+}
+```
 
 
 
