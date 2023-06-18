@@ -1,5 +1,5 @@
 ## Opdracht
-De opdracht was om een verassende realtime web applicatie te amken voor onze opdrachtgever
+De opdracht was om een verassende realtime web applicatie te amken voor onze opdrachtgever die een functie heeft die realtime werkt en waar alle teemleden aan gesleuteld hebben zodat ze de techniek een keer gebruikt hebben.
 
 ## User story
 
