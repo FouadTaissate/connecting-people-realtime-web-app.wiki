@@ -90,6 +90,34 @@ Ik heb gebruik gemaakt van grids omdat je met behulp van grids controle hebt ove
 
 Onze tipruimte is een realtime chatroom gebaseerd op de 'my first chatroom' deeltaak. We hebben de sockets op dezelfde manier gebruikt als we allemaal in onze chatroom ook hadden gedaan. 
 
+``` js
+import express from "express";
+import { Server } from "socket.io";
+import { createServer } from "http";
+
+const server = express();
+const http = createServer(server);
+const ioServer = new Server(http);
+const port = process.env.PORT || 4000;
+const historySize = 50;
+
+let history = [];
+
+  client.emit("history", history);
+
+  client.on("message", (message) => {
+    while (history.length > historySize) {
+      history.shift();
+    }
+    history.push(message);
+
+    console.log(`user ${client.id} sent message: ${message}`);
+
+    ioServer.emit("message", message);
+  });
+
+```
+
 Met deze code zorgden we ervoor dat er een dubbele punt achter de auteur werd geplaatst en dat beide input-velden na het sturen van een tip geleegd worden. 
 
 ``` js
@@ -119,7 +147,9 @@ De ingezonden tips worden als een grid ingeladen:
 }
 ```
 
-
+### Bronnen
+* [Justus git](https://github.com/ju5tu5/barebonechat)
+* [Socket.io documentatie](https://socket.io/docs/v4/)
 
 
 ## Tekenruimte
